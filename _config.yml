@@ -6,7 +6,8 @@ lang: en
 markdown: kramdown
 author:
   name: Alexandre Rabelo
-  email: alexandremrabelo@gmail.com
+  email: alexandre.rabelo@mackenzie.br
+  email_fgv: alexandre.mendes@fgv.br
 links:
   orcid: https://orcid.org/0000-0002-4228-6831
   lattes: http://lattes.cnpq.br/6247050005914643

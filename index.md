@@ -10,7 +10,7 @@ title: Home
     <h1>Alexandre Rabelo</h1>
     <p class="role">Professor of Economics · Mackenzie Presbyterian University · FGV EESP</p>
     <p class="contact">
-      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> · <a href="mailto:{{ site.author.email_fgv }}">{{ site.author.email_fgv }}</a>
       {% if site.links.orcid != "" %}· <a href="{{ site.links.orcid }}">ORCID</a>{% endif %}
       {% if site.links.lattes != "" %}· <a href="{{ site.links.lattes }}">Lattes</a>{% endif %}
       {% if site.links.ssrn != "" %}· <a href="{{ site.links.ssrn }}">SSRN</a>{% endif %}
