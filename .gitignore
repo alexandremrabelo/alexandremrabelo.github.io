@@ -2,3 +2,10 @@ _site/
 .jekyll-cache/
 .sass-cache/
 .DS_Store
+cv-latex/*.aux
+cv-latex/*.log
+cv-latex/*.out
+cv-latex/*.fls
+cv-latex/*.fdb_latexmk
+cv-latex/*.synctex.gz
+cv-latex/cv.pdf
