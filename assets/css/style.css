@@ -1,0 +1,33 @@
+:root{--text:#1f2328;--muted:#5b6370;--accent:#1d4e89;--line:#e3e6ea;--bg:#fff;--max:760px}
+@media (prefers-color-scheme:dark){:root{--text:#e6e8eb;--muted:#a4abb6;--accent:#7fb0e8;--line:#30353c;--bg:#15181c}}
+*{box-sizing:border-box}
+html{font-size:17px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,"Iowan Old Style","Times New Roman",serif;line-height:1.6}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.site-header{border-bottom:1px solid var(--line);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.site-header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;padding-top:.9rem;padding-bottom:.9rem}
+.site-name{font-weight:600;color:var(--text);font-size:1.05rem}
+nav a{margin-left:1.1rem;color:var(--muted);font-size:.92rem}
+nav a.active,nav a:hover{color:var(--accent)}
+main{padding-top:2rem;padding-bottom:2rem}
+h1{font-size:1.8rem;margin:.2rem 0 .4rem;line-height:1.2}
+h2{font-size:1.2rem;margin:2rem 0 .6rem;padding-bottom:.25rem;border-bottom:1px solid var(--line);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:600}
+.profile{display:flex;gap:1.4rem;align-items:center;margin-bottom:1.5rem}
+.photo{width:140px;height:140px;object-fit:cover;border-radius:50%}
+.role{color:var(--muted);margin:0 0 .3rem}
+.contact{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.9rem;margin:0}
+ul.papers{list-style:none;padding:0}
+ul.papers li{margin-bottom:1.3rem}
+.paper-title{font-weight:600}
+.year,.meta,.venue{color:var(--muted)}
+.venue{font-style:italic}
+.summary{font-size:.95rem;margin-top:.2rem}
+.links a{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.82rem;border:1px solid var(--line);border-radius:4px;padding:.1rem .5rem;margin-right:.4rem;display:inline-block;margin-top:.35rem}
+.button{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;border:1px solid var(--accent);border-radius:4px;padding:.35rem .9rem;display:inline-block}
+.site-footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;padding-top:1rem;padding-bottom:2rem;color:var(--muted);font-size:.8rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (max-width:560px){.profile{flex-direction:column;align-items:flex-start}nav a{margin-left:0;margin-right:1rem}}
+.photo.placeholder{display:flex;align-items:center;justify-content:center;flex:none;background:var(--line);color:var(--muted);font:600 2.2rem system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.05em}
+.course{margin-bottom:.4rem}
+.course .when{color:var(--muted)}

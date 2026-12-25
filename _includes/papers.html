@@ -1,0 +1,11 @@
+<ul class="papers">
+{% for p in include.items %}{% unless p.hidden %}
+  <li>
+    <span class="paper-title">{{ p.title }}</span>{% if p.year %} <span class="year">({{ p.year }})</span>{% endif %}
+    {% if p.authors %}<div class="meta">{{ p.authors }}</div>{% endif %}
+    {% if p.venue %}<div class="venue">{{ p.venue }}</div>{% endif %}
+    {% if p.summary %}<div class="summary">{{ p.summary }}</div>{% endif %}
+    {% if p.links %}<div class="links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</div>{% endif %}
+  </li>
+{% endunless %}{% endfor %}
+</ul>

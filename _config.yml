@@ -1,0 +1,28 @@
+title: Alexandre Rabelo
+description: Applied microeconomist. Political economy, public sector, health policy and labor markets in Brazil.
+url: "https://amrabelo.github.io"
+baseurl: ""
+lang: en
+markdown: kramdown
+author:
+  name: Alexandre Rabelo
+  email: alexandremrabelo@gmail.com
+links:
+  orcid: https://orcid.org/0000-0002-4228-6831
+  lattes: http://lattes.cnpq.br/6247050005914643
+  github: https://github.com/amrabelo
+  ssrn: ""            # cole aqui o link da sua página de autor no SSRN
+  scholar: ""         # cole aqui o link do seu perfil no Google Scholar
+nav:
+  - title: Research
+    url: /research/
+  - title: Teaching
+    url: /teaching/
+  - title: Code & Data
+    url: /code/
+  - title: CV
+    url: /cv/
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

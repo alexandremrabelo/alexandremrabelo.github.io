@@ -1,0 +1,67 @@
+# Edite aqui os artigos. Cada item aparece na página Research.
+# Campos: title, authors (coautores, sem você), venue, year, links (lista de {label, url}), summary, hidden (true para esconder)
+# Para um PDF seu: salve em files/papers/NOME.pdf e use url: /files/papers/NOME.pdf
+
+publications:
+  - title: "Do Black Politicians Matter? Political Leadership and Racial Composition in Top Public Sector Positions"
+    authors: "with Fernanda Estevan, Thiago de Lucena Coelho, and Marcos Nakaguma"
+    venue: "Journal of Development Economics"
+    year: 2026
+    links:
+      - label: Working paper (SSRN)
+        url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5183898
+      # - label: Journal version
+      #   url: COLE AQUI O LINK DO DOI
+    summary: "Using close elections and candidate race classified from photos of the 2004–2016 municipal elections, we ask whether electing a non-white mayor raises the share of non-white managers in Brazil's local public administration."
+  - title: "Looking Behind the Scenes: An Assessment of the Interdependence of Brazilian Cultural Industries"
+    authors: "with Amir B. Ferreira Neto and Fernando S. Perobelli"
+    venue: "The Review of Regional Studies, 48(2), 217–243"
+    year: 2018
+  - title: "Specificities of the Artistic Cultural Labor Market in Brazilian Metropolitan Regions between 2002 and 2010"
+    authors: "with Ana Flávia Machado and Arthur Gomes Moreira"
+    venue: "Journal of Cultural Economics, 38, 237–251"
+    year: 2014
+
+working_papers:
+  - title: "The Impacts of Mercosur on the Brazilian Labor Market"
+    authors: "with Caio de Souza Castro and Pedro Molina Ogeda"
+    year: 2026
+    links:
+      - label: SSRN
+        url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7413460
+    summary: "Preferential tariff cuts by Mercosur partners raised formal employment in Brazil's most exposed regions. Accounting for them roughly doubles the estimated job losses from Brazil's unilateral trade liberalization."
+  - title: "New Stadiums, More Fans? Match-Level Evidence from Brazilian Professional Football"
+    authors: "with Caio de Souza Castro and Pedro Molina Ogeda"
+    year: 2026
+    links:
+      - label: SSRN
+        url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7346299
+    summary: "Matches in the new World Cup and modern arenas of the Série A (2012–2015) draw about 55% more paying fans, and higher realized ticket prices account for nearly half of the revenue gain."
+  - title: "The Agricultural Footprint of the US-China Trade War: Evidence from Brazilian Microregions"
+    authors: "with Caio de Souza Castro, Pedro Molina Ogeda, and Lucas Mariano"
+    year: 2026
+    links:
+      - label: SSRN
+        url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7346303
+    summary: "Regions more exposed to China's shift toward Brazilian soy expanded soy area at the expense of pasture, with forest loss concentrated in frontier areas with weak property rights."
+  - title: "Access to Technical & Vocational Education and Training and Labour Market Outcomes: A Theoretical Approach Based on Job Market Signaling"
+    authors: "with Flávia Chein and Daniel Monte"
+    summary: "Presented at the IEA World Congress (2017) and the Brazilian Econometric Society Meeting (SBE, 2016)."
+
+work_in_progress:
+  - title: "Politicians' Careers"
+    authors: "with Fernanda Estevan"
+    summary: "Monetary and non-monetary returns to winning a mayoral election in Brazil: wages during and after office, firm ownership, political careers, and occupational transitions."
+  - title: "Do Parents' Days Off Matter? The 1988 Constitutional Workweek Reform, Parental Time, and Children's Human Capital in Brazil"
+    authors: "with Caio de Souza Castro and Pedro Molina Ogeda"
+  - title: "Threatened, Then Spared: Trade-Policy Uncertainty and Brazilian Exporters"
+    authors: "with Caio de Souza Castro and Pedro Molina Ogeda"
+
+other_publications:
+  - title: "Conexões Políticas na Saúde: um estudo sobre doações de campanha e encontros com autoridades regulatórias na ANS"
+    venue: "Chapter 9 in Setor Privado e Relações Público-Privadas da Saúde no Brasil. IEPS and Instituto Umane"
+    year: 2024
+  - title: "Impacto dos novos estádios sobre a demanda por ingressos do Campeonato Brasileiro 2012–2014"
+    authors: "with R. Freguglia"
+    venue: "Anais do XIV Encontro Nacional da ABER (ENABER)"
+    year: 2016
