@@ -1,4 +1,6 @@
 ---
+lang: en
+ref: teaching
 layout: page
 title: Teaching
 permalink: /teaching/

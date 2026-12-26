@@ -1,4 +1,6 @@
 ---
+lang: en
+ref: code
 layout: page
 title: Code & Data
 permalink: /code/

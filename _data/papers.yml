@@ -1,6 +1,8 @@
 # Edite aqui os artigos. Cada item aparece na página Research.
-# Campos: title, authors (coautores, sem você), venue, year, links (lista de {label, url}), summary, hidden (true para esconder)
+# Campos: title, authors (coautores, sem você), venue, year, links (lista de {label, url}), summary (resumo, abre no botão Abstract), note (nota curta sempre visível, ex. onde foi apresentado), hidden (true para esconder)
 # Para um PDF seu: salve em files/papers/NOME.pdf e use url: /files/papers/NOME.pdf
+# Versão em português (/pt/pesquisa/): summary_pt, note_pt e venue_pt substituem summary, note e venue; label_pt traduz o rótulo de um link.
+#   Sem o campo _pt, a versão PT mostra o texto em inglês. Títulos ficam como publicados.
 
 publications:
   - title: "Do Black Politicians Matter? Political Leadership and Racial Composition in Top Public Sector Positions"
@@ -9,16 +11,19 @@ publications:
     year: 2027
     links:
       - label: Journal
+        label_pt: Artigo
         url: https://doi.org/10.1016/j.jdeveco.2026.103957
       - label: Working paper (SSRN)
         url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5183898
     summary: "Using close elections and candidate race classified from photos of the 2004–2016 municipal elections, we ask whether electing a non-white mayor raises the share of non-white managers in Brazil's local public administration."
+    summary_pt: "Usando eleições acirradas e a raça dos candidatos classificada a partir de fotos das eleições municipais de 2004 a 2016, investigamos se eleger um prefeito não branco aumenta a participação de não brancos nos cargos de gestão da administração pública local no Brasil."
   - title: "Looking Behind the Scenes: An Assessment of the Interdependence of Brazilian Cultural Industries"
     authors: "with Amir B. Ferreira Neto and Fernando S. Perobelli"
     venue: "The Review of Regional Studies, 48(2), 217–243"
     year: 2018
     links:
       - label: Journal
+        label_pt: Artigo
         url: https://doi.org/10.52324/001c.8000
   - title: "Specificities of the Artistic Cultural Labor Market in Brazilian Metropolitan Regions between 2002 and 2010"
     authors: "with Ana Flávia Machado and Arthur Gomes Moreira"
@@ -26,6 +31,7 @@ publications:
     year: 2014
     links:
       - label: Journal
+        label_pt: Artigo
         url: https://doi.org/10.1007/s10824-013-9210-1
 
 working_papers:
@@ -36,6 +42,7 @@ working_papers:
       - label: SSRN
         url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7413460
     summary: "Preferential tariff cuts by Mercosur partners raised formal employment in Brazil's most exposed regions. Accounting for them roughly doubles the estimated job losses from Brazil's unilateral trade liberalization."
+    summary_pt: "As reduções tarifárias preferenciais concedidas pelos parceiros do Mercosul aumentaram o emprego formal nas regiões brasileiras mais expostas a elas. Levá-las em conta praticamente dobra a estimativa de empregos perdidos com a liberalização comercial unilateral do Brasil."
   - title: "New Stadiums, More Fans? Match-Level Evidence from Brazilian Professional Football"
     authors: "with Caio de Souza Castro and Pedro Molina Ogeda"
     year: 2026
@@ -43,6 +50,7 @@ working_papers:
       - label: SSRN
         url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7346299
     summary: "Matches in the new World Cup and modern arenas of the Série A (2012–2015) draw about 55% more paying fans, and higher realized ticket prices account for nearly half of the revenue gain."
+    summary_pt: "Jogos nas novas arenas da Copa do Mundo e em outras arenas modernas da Série A (2012–2015) atraem cerca de 55% mais torcedores pagantes, e os preços efetivos mais altos dos ingressos respondem por quase metade do ganho de receita."
   - title: "The Agricultural Footprint of the US-China Trade War: Evidence from Brazilian Microregions"
     authors: "with Caio de Souza Castro, Pedro Molina Ogeda, and Lucas Mariano"
     year: 2026
@@ -50,19 +58,32 @@ working_papers:
       - label: SSRN
         url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7346303
     summary: "Regions more exposed to China's shift toward Brazilian soy expanded soy area at the expense of pasture, with forest loss concentrated in frontier areas with weak property rights."
-  - title: "Access to Technical & Vocational Education and Training and Labour Market Outcomes: A Theoretical Approach Based on Job Market Signaling"
-    authors: "with Flávia Chein and Daniel Monte"
-    summary: "Presented at the IEA World Congress (2017) and the Brazilian Econometric Society Meeting (SBE, 2016)."
+    summary_pt: "Regiões mais expostas à mudança da China em direção à soja brasileira expandiram a área de soja à custa de pastagens, com o desmatamento concentrado em áreas de fronteira com direitos de propriedade frágeis."
 
 work_in_progress:
+  - title: "Corruption and Health"
+    authors: "with Lia Braga, Cláudio Ferraz, Christopher Millett, Thomas Hone, and Rudi Rocha"
   - title: "Politicians' Careers"
     summary: "Monetary and non-monetary returns to winning a mayoral election in Brazil: wages during and after office, firm ownership, political careers, and occupational transitions. Presented at the Brazilian Econometric Society Meeting (SBE), 2022."
+    summary_pt: "Retornos monetários e não monetários de vencer uma eleição para prefeito no Brasil: salários durante e após o mandato, participação societária em empresas, carreira política e transições ocupacionais. Apresentado no Encontro Brasileiro de Econometria (SBE), 2022."
   - title: "Do Parents' Days Off Matter? The 1988 Constitutional Workweek Reform, Parental Time, and Children's Human Capital in Brazil"
     authors: "with Caio de Souza Castro and Pedro Molina Ogeda"
   - title: "Threatened, Then Spared: Trade-Policy Uncertainty and Brazilian Exporters"
     authors: "with Caio de Souza Castro and Pedro Molina Ogeda"
+  - title: "Access to Technical & Vocational Education and Training and Labour Market Outcomes: A Theoretical Approach Based on Job Market Signaling"
+    authors: "with Flávia Chein and Daniel Monte"
+    note: "Presented at the IEA World Congress (2017) and the Brazilian Econometric Society Meeting (SBE, 2016)."
+    note_pt: "Apresentado no Congresso Mundial da IEA (2017) e no Encontro Brasileiro de Econometria (SBE, 2016)."
 
 other_publications:
   - title: "Conexões Políticas na Saúde: um estudo sobre doações de campanha e encontros com autoridades regulatórias na ANS"
     venue: "Chapter 9 in Setor Privado e Relações Público-Privadas da Saúde no Brasil. IEPS and Instituto Umane"
+    venue_pt: "Capítulo 9 de Setor Privado e Relações Público-Privadas da Saúde no Brasil. IEPS e Instituto Umane"
     year: 2024
+    links:
+      - label: Chapter (PDF)
+        label_pt: Capítulo (PDF)
+        url: "https://ieps.org.br/sdc_download/17803/?key=wly89sk9yl2ngyo7zk1ix3rso2t2ud"
+      - label: Full IEPS study
+        label_pt: Estudo completo do IEPS
+        url: https://ieps.org.br/setor-privado-e-relacoes-publico-privadas-da-saude-no-brasil-em-busca-do-seguro-perdido-estudos/

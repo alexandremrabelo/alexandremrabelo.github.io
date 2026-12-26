@@ -1,11 +1,23 @@
+{%- comment -%}
+Uso: {% include papers.html items=site.data.papers.publications lang=page.lang %}
+Na versão PT usa summary_pt, note_pt, venue_pt e label_pt quando existem; os coautores ("with ..., and ...") viram "com ... e ...".
+{%- endcomment -%}
+{%- assign pt = false -%}{%- if include.lang == "pt" -%}{%- assign pt = true -%}{%- endif -%}
 <ul class="papers">
 {% for p in include.items %}{% unless p.hidden %}
+  {%- assign summary = p.summary -%}{%- assign note = p.note -%}{%- assign venue = p.venue -%}{%- assign authors = p.authors -%}
+  {%- if pt -%}
+    {%- if p.summary_pt -%}{%- assign summary = p.summary_pt -%}{%- endif -%}
+    {%- if p.note_pt -%}{%- assign note = p.note_pt -%}{%- endif -%}
+    {%- if p.venue_pt -%}{%- assign venue = p.venue_pt -%}{%- endif -%}
+    {%- if authors -%}{%- assign authors = authors | replace: "with ", "com " | replace: ", and ", " e " | replace: " and ", " e " -%}{%- endif -%}
+  {%- endif %}
   <li>
-    <span class="paper-title">{{ p.title }}</span>{% if p.year %} <span class="year">({{ p.year }})</span>{% endif %}
-    {% if p.authors %}<div class="meta">{{ p.authors }}</div>{% endif %}
-    {% if p.venue %}<div class="venue">{{ p.venue }}</div>{% endif %}
-    {% if p.summary %}<div class="summary">{{ p.summary }}</div>{% endif %}
-    {% if p.links %}<div class="links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</div>{% endif %}
+    <span class="paper-title">{% if p.links %}<a href="{{ p.links[0].url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>{% if p.year %} <span class="year">({{ p.year }})</span>{% endif %}
+    {% if authors %}<div class="meta">{{ authors }}</div>{% endif %}
+    {% if venue %}<div class="venue">{{ venue }}</div>{% endif %}
+    {% if note %}<div class="meta note">{{ note }}</div>{% endif %}
+    {% if summary or p.links %}<div class="links">{% for l in p.links %}<a href="{{ l.url }}">{% if pt and l.label_pt %}{{ l.label_pt }}{% else %}{{ l.label }}{% endif %}</a>{% endfor %}{% if summary %}<details class="abstract"><summary>{% if pt %}Resumo{% else %}Abstract{% endif %}</summary><div class="summary">{{ summary }}</div></details>{% endif %}</div>{% endif %}
   </li>
 {% endunless %}{% endfor %}
 </ul>

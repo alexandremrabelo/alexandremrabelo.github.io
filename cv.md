@@ -1,4 +1,6 @@
 ---
+lang: en
+ref: cv
 layout: page
 title: CV
 permalink: /cv/

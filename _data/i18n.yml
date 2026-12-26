@@ -1,0 +1,37 @@
+# Textos fixos do site em cada língua (menu, rodapé, rótulos).
+# O menu de cada língua fica aqui. Para pôr Code & Data / Códigos e dados no menu, descomente as linhas.
+en:
+  html_lang: en
+  home: /
+  cv_url: /cv/
+  description: Applied microeconomist. Political economy, public sector, health policy and labor markets in Brazil.
+  updated: Last updated
+  abstract: Abstract
+  switch_label: Language
+  nav:
+    - title: Research
+      url: /research/
+    - title: Teaching
+      url: /teaching/
+    # - title: Code & Data
+    #   url: /code/
+    - title: CV
+      url: /cv/
+pt:
+  html_lang: pt-BR
+  home: /pt/
+  cv_url: /pt/cv/
+  description: Economista aplicado. Economia política, setor público, política de saúde e mercados de trabalho no Brasil.
+  updated: Atualizado em
+  abstract: Resumo
+  switch_label: Idioma
+  months: [janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro, dezembro]
+  nav:
+    - title: Pesquisa
+      url: /pt/pesquisa/
+    - title: Ensino
+      url: /pt/ensino/
+    # - title: Códigos e dados
+    #   url: /pt/codigo/
+    - title: CV
+      url: /pt/cv/
