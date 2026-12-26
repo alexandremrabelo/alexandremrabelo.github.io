@@ -19,6 +19,7 @@ links:
 # Code & Data fora do menu até ter o primeiro repositório; as páginas /code/ e /pt/codigo/ continuam no site.
 exclude:
   - README.md
+  - ATUALIZAR.md
   - Gemfile
   - Gemfile.lock
   - cv-latex/*.log
